@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediAssist – Rural Clinic Network</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            margin: 0;
+            padding: 0;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a73e8;
+            color: #fff;
+            padding: 1rem 0.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        header p {
+            margin: 0.3rem 0 0;
+            font-size: 0.95rem;
+        }
+
+        main {
+            max-width: 960px;
+            margin: 1rem auto 2rem;
+            padding: 0 1rem;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            color: #1a4b8f;
+        }
+
+        .card h3 {
+            margin: 0.2rem 0;
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e8f0fe;
+            padding: 0.15rem 0.5rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+        }
+
+        .doctor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+
+        .timing-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .timing-table th,
+        .timing-table td {
+            border: 1px solid #ddd;
+            padding: 0.4rem;
+            text-align: left;
+        }
+
+        .timing-table th {
+            background-color: #f0f4ff;
+        }
+
+        .highlight {
+            font-weight: bold;
+        }
+
+        .contact-info p {
+            margin: 0.2rem 0;
+        }
+
+        footer {
+            background-color: #0f3057;
+            color: #fff;
+            text-align: center;
+            padding: 0.8rem;
+            font-size: 0.85rem;
+        }
+
+        .note {
+            font-size: 0.9rem;
+            background: #fff7e6;
+            border-left: 4px solid #ffa000;
+            padding: 0.6rem 0.8rem;
+            margin-top: 0.8rem;
+            border-radius: 4px;
+        }
+
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MediAssist – Rural Clinic Network</h1>
+        <p>Helping villagers in Telangana find nearby doctors, clinics and timings easily.</p>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section class="card" aria-labelledby="about-heading">
+            <h2 id="about-heading">About MediAssist</h2>
+            <p>
+                MediAssist is a simple information page created for villagers in rural Telangana.
+                It lists doctors, their specialties, clinic locations and consultation timings,
+                so that people can quickly find healthcare support near them.
+            </p>
+            <p>
+                This page is for <span class="highlight">information only</span>. For serious or emergency health
+                problems, please contact the nearest Government Hospital, Primary Health Centre (PHC), or dial
+                <span class="highlight">108 Ambulance</span>.
+            </p>
+        </section>
+
+        <!-- Doctors Section -->
+        <section class="card" aria-labelledby="doctors-heading">
+            <h2 id="doctors-heading">Doctors &amp; Clinic Timings</h2>
+            <p class="note">
+                Note: Timings may change on festivals or government holidays. Please call the clinic before visiting.
+            </p>
+
+            <div class="doctor-grid">
+                <!-- Doctor 1 -->
+                <article class="card" aria-label="Doctor 1 – General Physician">
+                    <h3>Dr. Raghav Reddy</h3>
+                    <p>
+                        <span class="tag">General Physician</span>
+                        <span class="tag">MBBS</span>
+                    </p>
+                    <p><strong>Clinic:</strong> Sri Lakshmi Clinic, Kothapally Village</p>
+                    <table class="timing-table" aria-label="Timings for Dr. Raghav Reddy">
+                        <tr>
+                            <th>Days</th>
+                            <th>Morning</th>
+                            <th>Evening</th>
+                        </tr>
+                        <tr>
+                            <td>Mon – Sat</td>
+                            <td>09:00 – 12:30</td>
+                            <td>17:00 – 20:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td colspan="2">Closed (only emergency phone support)</td>
+                        </tr>
+                    </table>
+                    <div class="contact-info">
+                        <p><strong>Contact:</strong> +91 9XXXX XXXXX</p>
+                        <p><strong>Language:</strong> Telugu, Hindi</p>
+                    </div>
+                </article>
+
+                <!-- Doctor 2 -->
+                <article class="card" aria-label="Doctor 2 – Child Specialist">
+                    <h3>Dr. Meera Shanmugam</h3>
+                    <p>
+                        <span class="tag">Child Specialist</span>
+                        <span class="tag">MD Pediatrics</span>
+                    </p>
+                    <p><strong>Clinic:</strong> Balaji Children Clinic, Ramapuram</p>
+                    <table class="timing-table" aria-label="Timings for Dr. Meera Shanmugam">
+                        <tr>
+                            <th>Days</th>
+                            <th>Morning</th>
+                            <th>Evening</th>
+                        </tr>
+                        <tr>
+                            <td>Mon – Fri</td>
+                            <td>10:00 – 13:00</td>
+                            <td>17:30 – 19:30</td>
+                        </tr>
+                        <tr>
+                            <td>Sat</td>
+                            <td colspan="2">09:30 – 12:30 (Only Vaccinations)</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td colspan="2">Closed</td>
+                        </tr>
+                    </table>
+                    <div class="contact-info">
+                        <p><strong>Contact:</strong> +91 8XXXX XXXXX</p>
+                        <p><strong>WhatsApp:</strong> Available for appointment confirmation</p>
+                    </div>
+                </article>
+
+                <!-- Doctor 3 -->
+                <article class="card" aria-label="Doctor 3 – Gynecologist">
+                    <h3>Dr. Sushma Kulkarni</h3>
+                    <p>
+                        <span class="tag">Gynecologist</span>
+                        <span class="tag">Women’s Health</span>
+                    </p>
+                    <p><strong>Clinic:</strong> Annapurna Health Centre, Lingapur</p>
+                    <table class="timing-table" aria-label="Timings for Dr. Sushma Kulkarni">
+                        <tr>
+                            <th>Days</th>
+                            <th>Morning</th>
+                            <th>Evening</th>
+                        </tr>
+                        <tr>
+                            <td>Mon – Sat</td>
+                            <td>08:30 – 11:30</td>
+                            <td>16:30 – 19:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td colspan="2">On Call (Delivery cases only)</td>
+                        </tr>
+                    </table>
+                    <div class="contact-info">
+                        <p><strong>Contact:</strong> +91 7XXXX XXXXX</p>
+                        <p><strong>Female staff available</strong> for assistance.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Emergency Section -->
+        <section class="card" aria-labelledby="emergency-heading">
+            <h2 id="emergency-heading">Emergency Help</h2>
+            <p>
+                In case of serious health problems like chest pain, unconsciousness, heavy bleeding,
+                or accidents:
+            </p>
+            <ul>
+                <li>Dial <strong>108</strong> – Free Ambulance Service (Telangana).</li>
+                <li>Go to the nearest Government Hospital or Primary Health Centre (PHC).</li>
+                <li>Do not wait only for clinic timings in emergency situations.</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="card" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact &amp; Feedback</h2>
+            <p>
+                For updating doctor details or timings, you can contact the MediAssist volunteer team.
+            </p>
+            <div class="contact-info">
+                <p><strong>Phone (Volunteer Co-ordinator):</strong> +91 9XXXX XXXXX</p>
+                <p><strong>Email:</strong> mediassist.rural@support.example</p>
+                <p><strong>Note:</strong> This is an information service only. We do not provide online consultation.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        MediAssist – Rural Clinic Network, Telangana · This page is for information only and does not replace a doctor’s advice.
+    </footer>
+</body>
+</html>
